@@ -1,0 +1,4 @@
+interface:
+  display_name: "程安公众号排版"
+  short_description: "蓝金正文排版、微信安全内链、信息索引与双原生公众号名片"
+  default_prompt: "Use $anncheng001-wechat-format 将硬科技资讯正文排版为可粘贴到微信公众号后台的蓝金 HTML。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "咪蒙写作"
+  short_description: "用标题、故事、情绪递进和金句技巧改写公众号文章与成长日志"
+  default_prompt: "使用 $mimeng-writing 把我的素材改写成可直接发布的公众号文章。"
