@@ -1,6 +1,6 @@
 # Cheng An Codex Skills
 
-Three reusable Codex skills for Cheng An's writing and WeChat publishing workflow.
+Reusable Codex skills for Cheng An's writing and WeChat publishing workflow.
 
 ## Included skills
 
@@ -22,3 +22,11 @@ Each installed folder must retain its `SKILL.md` file and any bundled `agents/`,
 
 - The WeChat formatting skill contains public WeChat profile-card parameters and public contact information used by its output template.
 - No repository-wide license is asserted here. Preserve the attribution embedded in individual skills.
+
+## 程安抖音短视频封面
+
+- [Skill 与说明](skills/anncheng-douyin-cover/README.md)
+- [下载完整 ZIP 包](downloads/anncheng-douyin-cover.zip?raw=true)
+- [另一台电脑的豆包配置说明](skills/anncheng-douyin-cover/豆包配置说明.md)
+
+内含原版规则、提示词模板及人物/字体两张参考图。豆包端实际安装与生图尚未验证。

@@ -1,0 +1,6 @@
+interface:
+  display_name: "AnnCheng程安抖音短视频封面制作"
+  short_description: "固定3:4海报拼贴风，询问标题与表情后先展示提示词再生成抖音封面"
+  default_prompt: "使用 $anncheng-douyin-cover 根据我的短视频主题制作一张3:4抖音封面。"
+policy:
+  allow_implicit_invocation: false
