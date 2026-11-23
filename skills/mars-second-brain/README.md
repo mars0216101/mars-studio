@@ -9,7 +9,7 @@
 用 Node.js 自带的 `npx` 将 Skill 安装到 Codex 的用户目录：
 
 ```bash
-npx -y skills add 13088943361-cloud/mars-public --skill mars-second-brain --agent codex -g -y
+npx -y skills add mars0216101/mars-public --skill mars-second-brain --agent codex -g -y
 ```
 
 也可以将仓库中的 `skills/mars-second-brain/` 整个目录复制到 `~/.codex/skills/`。安装后打开一个新 Codex 会话，输入 `$mars-second-brain`。建库需要本机有 `python3`。需要在 Obsidian 里打开时，先确认本机装有 Obsidian。
