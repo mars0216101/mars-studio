@@ -1,0 +1,4 @@
+interface:
+  display_name: "mars-Second Brain"
+  short_description: "实际新建本地 Markdown 或 Obsidian 知识库，可从首批资料建立有出处的知识条目。"
+  default_prompt: "使用 $mars-second-brain 在指定目录新建一个知识库，并整理我提供的首批资料。"
