@@ -1,5 +1,9 @@
-# Mars Public
+# Mars Studio
 
-The four content-production skills and their associated assets and download package were moved to the owner's private repository on 2026-11-08.
+## [mars-Second Brain](skills/mars-second-brain/README.md)
 
-They are no longer distributed from the current version of this repository. This change does not remove files from earlier Git commits or copies previously downloaded by others.
+用一句话创建本地 Markdown 知识库或 Obsidian 仓库。你可以先建空库，也可以带上第一批资料，让 Codex 登记来源并整理成能追溯原文的笔记。
+
+将 [`mars-second-brain` 文件夹](skills/mars-second-brain/) 整体放进 `~/.codex/skills/`。打开 Codex 新对话，输入下面这句话。
+
+> 用 $mars-second-brain 在文稿目录新建一个「项目复盘」知识库。
